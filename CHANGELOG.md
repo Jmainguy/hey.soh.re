@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/Jmainguy/hey.soh.re/compare/v2.0.1...v2.0.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** release updated dependencies ([e7c9f78](https://github.com/Jmainguy/hey.soh.re/commit/e7c9f782a9f4727856427068b9018215d4c8a6e4))
+
 ## [2.0.1](https://github.com/Jmainguy/hey.soh.re/compare/v2.0.0...v2.0.1) (2026-08-23)
 
 
