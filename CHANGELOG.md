@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.3](https://github.com/Jmainguy/hey.soh.re/compare/v2.0.2...v2.0.3) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([54fb2c6](https://github.com/Jmainguy/hey.soh.re/commit/54fb2c6e7d7042ef17d5f8129130b21b3cfd6bfb))
+
 ## [2.0.2](https://github.com/Jmainguy/hey.soh.re/compare/v2.0.1...v2.0.2) (2026-12-07)
 
 
